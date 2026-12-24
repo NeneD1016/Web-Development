@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Adventure Park Challenge</title>
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://jsdelivr.net" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+  <!-- 1. Top Title Banner -->
+  <header class="bg-warning text-dark text-center p-5 border-bottom border-4 border-dark">
+    <h1 class="display-3 fw-bold">🌲 Adventure Park Challenge 🌲</h1>
+    <p class="fs-4">Pick a fun challenge below and become a Park Explorer!</p>
+  </header>
+
+  <!-- 2. Main Content Box -->
+  <main class="container my-5">
+    <h2 class="text-center fw-bold mb-4">Choose Your Challenge</h2>
+
+    <!-- 3. Three Colorful Cards -->
+    <div class="row g-4 text-center">
+
+      <!-- Card 1: Green -->
+      <div class="col-12 col-md-4">
+        <div class="card bg-success text-white h-100 p-3 rounded-4 shadow">
+          <div class="card-body">
+            <h1 class="display-4">🌴</h1>
+            <h3 class="fw-bold">Jungle Bridge</h3>
+            <p class="fs-5">Walk across the swinging rope bridge high in the trees!</p>
+            <a href="#join" class="btn btn-light btn-lg fw-bold mt-2">Play Easy</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2: Blue -->
+      <div class="col-12 col-md-4">
+        <div class="card bg-info text-dark h-100 p-3 rounded-4 shadow">
+          <div class="card-body">
+            <h1 class="display-4">⚡</h1>
+            <h3 class="fw-bold">Sky Zipline</h3>
+            <p class="fs-5">Zoom fast over the big blue lake like a superhero!</p>
+            <a href="#join" class="btn btn-dark btn-lg fw-bold mt-2">Play Medium</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3: Red -->
+      <div class="col-12 col-md-4">
+        <div class="card bg-danger text-white h-100 p-3 rounded-4 shadow">
+          <div class="card-body">
+            <h1 class="display-4">🌋</h1>
+            <h3 class="fw-bold">Lava Wall</h3>
+            <p class="fs-5">Climb all the way to the top of the volcano wall!</p>
+            <a href="#join" class="btn btn-warning btn-lg fw-bold mt-2">Play Hard</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- 4. Easy Sign-Up Box -->
+    <div id="join" class="bg-primary text-white text-center p-5 rounded-4 mt-5 shadow">
+      <h2 class="fw-bold">🏆 Ready to Start?</h2>
+      <p class="fs-5">Type your explorer name below to join the park!</p>
+      <div class="col-md-6 mx-auto">
+        <input type="text" class="form-control form-control-lg mb-3 text-center" placeholder="Enter your name here">
+        <button class="btn btn-warning btn-lg fw-bold w-100">Let's Go!</button>
+      </div>
+    </div>
+  </main>
+
+  <!-- 5. Bottom Footer -->
+  <footer class="bg-dark text-white text-center p-3">
+    <p class="mb-0">Made for Adventure Park Explorers!</p>
+  </footer>
+
+</body>
+</html>
