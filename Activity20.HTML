@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nature Explorer</title>
+  <!-- Full Bootstrap 5 CSS Link -->
+  <link href="https://jsdelivr.net" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+  <!-- 1. Full-Width Header with Shadow -->
+  <header class="container-fluid bg-success text-white text-center py-5 shadow-sm">
+    <h1 class="display-5 fw-bold">🌿 Nature Explorer</h1>
+    <p class="lead mb-0">Discover amazing habitats and the animals that live there!</p>
+  </header>
+
+  <!-- 2. Centered Content Area -->
+  <main class="container my-5">
+    
+    <!-- Section Title -->
+    <div class="text-center mb-4">
+      <h2 class="fw-bold text-success">Pick a Habitat to Explore</h2>
+      <p class="text-muted">Each place has its own special weather and wildlife.</p>
+    </div>
+
+    <!-- Responsive Grid with Gap Spacing (g-4) -->
+    <div class="row g-4">
+
+      <!-- Card 1: Forest -->
+      <div class="col-md-4">
+        <div class="card h-100 border-success shadow-sm">
+          <div class="card-header bg-success text-white text-center fw-bold">
+            🌳 Forest Habitat
+          </div>
+          <div class="card-body text-center">
+            <h4 class="card-title text-success">Tall &amp; Shady</h4>
+            <p class="card-text">Forests are packed with giant trees, leafy plants, and busy animals like owls, bears, and foxes.</p>
+            <span class="badge rounded-pill bg-success-subtle text-success p-2">Cool &amp; Green</span>
+          </div>
+          <div class="card-footer bg-transparent border-0 text-center pb-3">
+            <button class="btn btn-outline-success btn-sm" onclick="alert('🦉 Forest Fact: One large oak tree can be home to hundreds of insects and birds!')">
+              Fun Forest Fact
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2: Ocean -->
+      <div class="col-md-4">
+        <div class="card h-100 border-primary shadow-sm">
+          <div class="card-header bg-primary text-white text-center fw-bold">
+            🐳 Ocean Habitat
+          </div>
+          <div class="card-body text-center">
+            <h4 class="card-title text-primary">Deep &amp; Blue</h4>
+            <p class="card-text">Oceans cover most of Earth! Whales, sea turtles, and glowing jellyfish swim from top to bottom.</p>
+            <span class="badge rounded-pill bg-primary-subtle text-primary p-2">Salty &amp; Vast</span>
+          </div>
+          <div class="card-footer bg-transparent border-0 text-center pb-3">
+            <button class="btn btn-outline-primary btn-sm" onclick="alert('🐙 Ocean Fact: Octopuses have three hearts and blue blood!')">
+              Fun Ocean Fact
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3: Mountain -->
+      <div class="col-md-4">
+        <div class="card h-100 border-warning shadow-sm">
+          <div class="card-header bg-warning text-dark text-center fw-bold">
+            🏔️ Mountain Habitat
+          </div>
+          <div class="card-body text-center">
+            <h4 class="card-title text-dark">High &amp; Rocky</h4>
+            <p class="card-text">Mountains tower into the clouds. Even in summer, the highest peaks stay covered in snow and ice.</p>
+            <span class="badge rounded-pill bg-warning-subtle text-dark p-2">Windy &amp; Cold</span>
+          </div>
+          <div class="card-footer bg-transparent border-0 text-center pb-3">
+            <button class="btn btn-outline-warning text-dark btn-sm" onclick="alert('🦅 Mountain Fact: Golden eagles can dive at speeds over 150 miles per hour!')">
+              Fun Mountain Fact
+            </button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- 3. Full-Width Footer -->
+  <footer class="container-fluid bg-dark text-white text-center py-3 mt-5">
+    <small>🌎 Keep Exploring &amp; Protect Our Planet</small>
+  </footer>
+
+</body>
+</html>
